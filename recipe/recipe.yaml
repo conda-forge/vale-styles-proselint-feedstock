@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.1"
+  version: "0.4.2"
   vale_name: proselint
   summary: proselint rules for vale grammar and style checker
   # well-known
@@ -20,7 +20,7 @@ package:
 
 source:
   - url: https://github.com/errata-ai/${{ vale_name }}/releases/download/v${{ version }}/${{ vale_name }}.zip
-    sha256: f9b2145d8c2b2a45c11cfe136c5f14566e2cf83f0c2d5a23b83559590d7bf256
+    sha256: 1bd1cebca49eb44b3dfcb0745fa3a3d3a8ef62159bd0194dfa55b24b1313f7ce
     target_directory: ${{ vale_name }}
   - url: https://raw.githubusercontent.com/vale-cli/${{ vale_name }}/refs/tags/v${{ version }}/LICENSE
     sha256: b1f23c552b813bb86d87ed697d895a5e03bf80a3882f9ffd87fcdeb176f103c0
